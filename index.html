@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мониторинг умного земледелия — средний уровень</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="dashboard">
+        <h1 class="dashboard__title">Мониторинг умного земледелия (вариант 12)</h1>
+
+        <section class="panel">
+            <h2 class="panel__title">Группировка по зонам (reduce)</h2>
+            <ul id="group-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Сортировка по нескольким полям (sort)</h2>
+            <ul id="sort-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Короткозамыкание some / every</h2>
+            <ul id="short-circuit-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Поиск по нескольким условиям (find, findIndex)</h2>
+            <ul id="find-results" class="panel__list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">CSV-обмен (split, join)</h2>
+            <ul id="csv-results" class="panel__list"></ul>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
